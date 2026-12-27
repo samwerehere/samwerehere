@@ -20,6 +20,6 @@ C · HTML/CSS · Python · Java
 Linkedin: https://www.linkedin.com/in/samayi-a-s/
 
 <p align="center">
-  <img src="assets/rotating-star.gif" alt="Rotating Star, animated ASCII art">
+  <img src="rotating-star.gif" alt="Rotating Star, animated ASCII art">
 </p>
 
