@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Samayi 🫧
+CS student who loves coding, design, and way too many other things to fit in one bio.
 
-<!--
-**samwerehere/samwerehere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm learning 🌿
 
-Here are some ideas to get you started:
+- 💻 Web Dev
+- 🔐 Cybersecurity
+- 🎮 Game Dev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools 🛠️
+
+Git · Figma · VS Code
+
+## Languages 💬
+
+C · HTML/CSS · Python · Java 
+
+## Find me 📫
+
+Linkedin: https://www.linkedin.com/in/samayi-a-s/
