@@ -1,4 +1,8 @@
-# Hi, I'm Samayi 🫧
+!# Hi, I'm Samayi 🫧
+<p align="center">
+  <img src="./banner.svg" alt="Profile banner" width="100%" />
+</p>
+
 CS student who loves coding, design, and way too many other things to fit in one bio.
 
 ## What I'm learning 🌿
@@ -19,6 +23,3 @@ C · HTML/CSS · Python · Java
 
 Linkedin: https://www.linkedin.com/in/samayi-a-s/
 
-<p align="center">
-  <img src="./banner.svg" alt="Profile banner" width="100%" />
-</p>
