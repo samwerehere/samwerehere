@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./bubbles.svg" alt="bubbles" width="100%" />
+  <img src="./bubble.svg" alt="bubbles" width="100%" />
 </p>
 
 # Hi, I'm Samayi 🫧
