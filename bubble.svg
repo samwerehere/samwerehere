@@ -1,0 +1,43 @@
+<svg width="800" height="260" viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bub" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ffc2e0" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#c9b6ff" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Text first, so bubbles draw on top of it -->
+  <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="400" y="125" font-size="46" font-weight="700" fill="#b57edc">Hi, I'm [Name]</text>
+    <text x="400" y="170" font-size="22" fill="#e58fb9">Coding · Design · Cybersecurity</text>
+  </g>
+
+  <!-- Bubbles (drawn last = on top of the text) -->
+  <g fill="url(#bub)" stroke="#e6c8ff" stroke-width="1.5">
+    <circle cx="90" cy="280" r="18">
+      <animate attributeName="cy" from="290" to="-30" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="90;110;90;70;90" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="230" cy="280" r="10">
+      <animate attributeName="cy" from="290" to="-30" dur="6s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="230;245;230;215;230" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="360" cy="280" r="24">
+      <animate attributeName="cy" from="290" to="-30" dur="10s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="360;380;360;340;360" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="490" cy="280" r="13">
+      <animate attributeName="cy" from="290" to="-30" dur="7s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="490;505;490;475;490" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="610" cy="280" r="20">
+      <animate attributeName="cy" from="290" to="-30" dur="9s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="610;630;610;590;610" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="720" cy="280" r="9">
+      <animate attributeName="cy" from="290" to="-30" dur="5.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="720;732;720;708;720" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
