@@ -9,8 +9,7 @@
 
   <!-- Text first, so bubbles draw on top of it -->
   <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="400" y="125" font-size="46" font-weight="700" fill="#b57edc">Hi, I'm [Name]</text>
-    <text x="400" y="170" font-size="22" fill="#e58fb9">Coding · Design · Cybersecurity</text>
+    <text x="400" y="125" font-size="46" font-weight="700" fill="#b57edc"></text>
   </g>
 
   <!-- Bubbles (drawn last = on top of the text) -->
