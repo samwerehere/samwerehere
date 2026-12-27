@@ -18,3 +18,7 @@ C · HTML/CSS · Python · Java
 ## Find me 📫
 
 Linkedin: https://www.linkedin.com/in/samayi-a-s/
+
+<p align="center">
+  <img src="./banner.svg" alt="Profile banner" width="100%" />
+</p>
