@@ -1,7 +1,7 @@
 # Hi, I'm Samayi 🫧
 CS student who loves coding, design, and way too many other things to fit in one bio.
 
-## What I'm learning 🌿
+## What I'm learning 
 
 - 💻 Web Dev
 - 🔐 Cybersecurity
